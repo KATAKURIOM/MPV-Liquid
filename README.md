@@ -1,5 +1,7 @@
 # MPV Liquid
 
+<p align="center"><img src="image_847bdac3-Photoroom.png" alt="MPV Liquid logo" width="220"></p>
+
 A Windows installer for MPV Liquid. The release archive contains the installer and bundled player files.
 
 ## Download
