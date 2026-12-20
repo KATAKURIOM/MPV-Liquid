@@ -4,7 +4,7 @@ A Windows installer for MPV Liquid. The release archive contains the installer a
 
 ## Download
 
-Download **MPV Liquid.zip** from the [latest release](https://github.com/KATAKURIOM/MPV-Liquid/releases/latest). Extract the ZIP before running the installer.
+Download **MPV-Liquid.zip** from the [latest release](https://github.com/KATAKURIOM/MPV-Liquid/releases/latest). Extract the ZIP before running the installer.
 
 ## Features
 
@@ -17,7 +17,7 @@ Download **MPV Liquid.zip** from the [latest release](https://github.com/KATAKUR
 
 ## Installation
 
-1. Download `MPV Liquid.zip` from [Releases](https://github.com/KATAKURIOM/MPV-Liquid/releases/latest).
+1. Download `MPV-Liquid.zip` from [Releases](https://github.com/KATAKURIOM/MPV-Liquid/releases/latest).
 2. Extract the ZIP to a folder.
 3. Open the extracted `MPV Liquid` folder and run `Setup.exe`.
 4. Choose the installation folder and configure the optional shortcut and media-registration settings.
